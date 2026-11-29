@@ -190,6 +190,11 @@ a specific layout. Here is an example:
 - [Use Case Github Issues and PRs](documentation/usecase-githubissues.md)
 - [Use Case FRITZ!Box call list](documentation/usecase-fritzbox-call-list.md)
 
+and further examples of what has been implemented using the JSONTemplate widget.
+Many thanks to Cyberraph:
+
+<https://forum.iobroker.net/topic/31521/test-widget-json-template-vis1-und-vis2-widget/106>
+
 ## Templatesystem
 
 ### Very Important Note for use in vis / vis-2
@@ -424,6 +429,7 @@ Loop over the attributes of an object
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
+
 ### 5.0.1 (2026-11-12)
 
 - fix optional vis-2 dependency
