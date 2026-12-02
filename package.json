@@ -30,7 +30,7 @@
     "@iobroker/testing": "^6.3.2",
     "@iobroker/vis-2-widgets-react-dev": "^4.0.4",
     "@iobroker/vis-2-widgets-testing": "^2.0.1",
-    "@types/node": "^25.9.9"
+    "@types/node": "^25.9.12"
   },
   "main": "widgets/vis2jsontemplate/customWidgets.js",
   "files": [
